@@ -1,0 +1,9 @@
+archive-2/olist_customers_dataset.csv: OK
+archive-2/olist_geolocation_dataset.csv: OK
+archive-2/olist_order_items_dataset.csv: OK
+archive-2/olist_order_payments_dataset.csv: OK
+archive-2/olist_order_reviews_dataset.csv: OK
+archive-2/olist_orders_dataset.csv: OK
+archive-2/olist_products_dataset.csv: OK
+archive-2/olist_sellers_dataset.csv: OK
+archive-2/product_category_name_translation.csv: OK

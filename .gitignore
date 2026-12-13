@@ -1,0 +1,16 @@
+.DS_Store
+/archive-2/
+/data/*.sqlite*
+/data/*.csv
+/excel/*.xlsx
+/excel/.*/
+/tableau/*.twbx
+/reports/seller_performance.csv
+*.twbx
+*.twbr
+*.twb
+/tableau/.*/
+.env
+.env.*
+*.pem
+*.key
